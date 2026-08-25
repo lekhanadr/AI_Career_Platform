@@ -1,0 +1,1 @@
+{% extends 'core/base.html' %}{% block content %}<div class="eyebrow">Application tracker</div><h1>Update {{ application.role }}.</h1><section class="panel half"><form method="post">{% csrf_token %}{{ form.as_p }}<button class="button" type="submit">Save changes</button></form></section>{% endblock %}
